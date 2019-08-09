@@ -1,1 +1,1 @@
-Copyright © 2018 Networking and Sensing Laboratory, Department of Computer Science, National Chaio Ting University. All rights reserved
+Copyright © 2018 Networking and Sensing Laboratory, Department of Computer Science, National Chiao Ting University. All rights reserved
