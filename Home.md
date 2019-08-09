@@ -1,4 +1,4 @@
-## 國立交通大學博碩論文模板
+## 安裝
 
 > 關於安裝資訊：https://www.latex-project.org/get/#tex-distributions
 
