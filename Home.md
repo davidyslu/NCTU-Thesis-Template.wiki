@@ -1,6 +1,6 @@
 # 國立交通大學博碩論文模板
 
-## Installation
+## 安裝
 
 > 關於安裝資訊：https://www.latex-project.org/get/#tex-distributions
 
@@ -14,7 +14,7 @@
     * [Overleaf](https://www.overleaf.com)
 
 ---
-## Usage
+## 如何操作？
 
 0. 下載此專案
 1. 執行以下指令進行編譯
@@ -36,7 +36,7 @@
     * 中間檔案為非必要檔案，已經寫入 `.gitignore` 中。
 
 ---
-## Description
+## 說明
 
 ```bash
 # In alphabetical order
@@ -91,5 +91,6 @@ nctu-thesis-template
 └── README.md                       # 說明文件 (本檔案)
 ```
 
+* 論文封面書背檔案放置於 `1-Cover/` 資料夾下的 `Spine.docx`，可以自行編輯。
 
 
