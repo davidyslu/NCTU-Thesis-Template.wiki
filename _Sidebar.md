@@ -1,4 +1,4 @@
-* [首頁](https://github.com/yungshenglu/NCTU-Thesis-Template/wiki/%E5%9C%8B%E7%AB%8B%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%E5%8D%9A%E7%A2%A9%E8%AB%96%E6%96%87%E6%A8%A1%E6%9D%BF)
+* [首頁](https://github.com/yungshenglu/NCTU-Thesis-Template/wiki)
 * [論文審定書與授權書](https://github.com/yungshenglu/NCTU-Thesis-Template/wiki/%E8%AB%96%E6%96%87%E5%AF%A9%E5%AE%9A%E6%9B%B8%E8%88%87%E6%8E%88%E6%AC%8A%E6%9B%B8)
 * [論文組態設定](https://github.com/yungshenglu/NCTU-Thesis-Template/wiki/%E8%AB%96%E6%96%87%E7%B5%84%E6%85%8B%E8%A8%AD%E5%AE%9A)
 * [中英文摘要](https://github.com/yungshenglu/NCTU-Thesis-Template/wiki/%E4%B8%AD%E8%8B%B1%E6%96%87%E6%91%98%E8%A6%81)
