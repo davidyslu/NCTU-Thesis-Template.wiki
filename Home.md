@@ -14,7 +14,6 @@
     * [Overleaf](https://www.overleaf.com)
 
 ---
----
 ## Usage
 
 0. 下載此專案
@@ -36,7 +35,6 @@
     ```
     * 中間檔案為非必要檔案，已經寫入 `.gitignore` 中。
 
----
 ---
 ## Description
 
