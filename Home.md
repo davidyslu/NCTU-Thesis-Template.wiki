@@ -45,7 +45,7 @@
             $ make
             ```
     * 印刷格式 (Print Mode)
-        1. 開啟 [`main.tex`](main.tex)。
+        1. 開啟 `main.tex`。
         2. 將以下程式碼 (Line 6) 中的 `upload` 改為 `print`。
             ```latex
             % Set the class of document by NCTU
