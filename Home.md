@@ -34,7 +34,7 @@
     * 中間檔案為非必要檔案，已經寫入 `.gitignore` 中。
 3. 如何選擇輸出格式？
     * 圖書館上傳格式 (Upload Mode)
-        1. 開啟 [`main.tex`](main.tex)。
+        1. 開啟 `main.tex`。
         2. 將以下程式碼 (Line 6) 中的 `print` 改為 `upload`。
             ```latex
             % Set the class of document by NCTU
@@ -55,6 +55,28 @@
             ```bash
             $ make
             ```
+
+---
+## 如何設定模板參數？
+
+1. 開啟 `main.tex`。
+2. 以下程式碼片段 (Line 6) 為控制模板的參數，其**先後順序不影響**。
+    ```latex
+    % Set the class of document by NCTU
+    \documentclass[master, watermark, final, print]{Class/NCTUtran}
+    ```
+    * 博碩論文選項
+        * 碩士論文：`master`
+        * 博士論文：`phd`
+    * 是否加上浮水印
+        * 加上浮水印：`watermark`
+    * 印刷模式
+        * 閱覽模式：`review`
+        * 草稿模式：`draft`
+        * 最終模式：`final`
+    * 使用模式
+        * 印刷模式：`print` (加上封面頁)
+        * 圖書館上傳模式：`upload` (移除封面頁)
 
 ---
 ## 說明
